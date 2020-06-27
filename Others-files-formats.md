@@ -1,9 +1,9 @@
 
 | Extension  | Description | Use IFF Format |
 | -----      | ----------- | -------------- |
-| [.geo](https://github.com/Galaxy1036/AL-Assets-RE/wiki) | Files who contains 3d models geometry | Yes |
-| [.iat](https://github.com/Galaxy1036/AL-Assets-RE/wiki) | Files who contains image atlas sprites info | Yes |
-| [.tgd](https://github.com/Galaxy1036/AL-Assets-RE/wiki) | File who contains font glyphs info | Yes |
+| [.geo](https://github.com/Galaxy1036/AL-Assets-RE/wiki/GEO-Files) | Files who contains 3d models geometry | Yes |
+| [.iat](https://github.com/Galaxy1036/AL-Assets-RE/wiki/IAT-Files) | Files who contains image atlas sprites info | Yes |
+| [.tgd](https://github.com/Galaxy1036/AL-Assets-RE/wiki/TGD-Files) | File who contains font glyphs info | Yes |
 | [.pvr](http://cdn.imgtec.com/sdk-documentation/PVR+File+Format.Specification.pdf) | Textures files | No |
 | .abt | TODO | Yes |
 | .aet | TODO | Yes |
