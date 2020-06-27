@@ -1,4 +1,3 @@
-# PAK files
 .pak files are common files used in many games as files archives a bit like .zip files. However Arcane Legends use a completely custom .pak format. The main .pak of the game (`android000.png`, spacetimes devs though they could bait us by changing the extension from .pak to .png lol) can be found in the APK files. Others .pak are downloaded from the spacetimes patch servers by the game at the first launch. You can easily grab them out of the application cache if you own a rooted device.
 
 ## Format
