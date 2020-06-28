@@ -55,7 +55,7 @@ The goal of the following data is to extract a big block of raw data that can be
 | UINT32 | uncompressed raw data blocks size, usually 65536 (0xFFFF) |
 | UINT32 | unknown, used to calculate the amount of raw blocks |
 
-The amount of raw data blocks using the following formula:
+The amount of raw data blocks is calulated using the following formula:
 
     blocks_amount = ((unknown + uncompressed_block_size - 1) // uncompressed_block_size) + 1
 
