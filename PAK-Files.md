@@ -19,8 +19,8 @@ You can find a desciption block for each files.
 
 | Data type | Purpose |
 | -----| ------------- |
-| UINT32 | Unknown, seems to grow at each iteration |
-| UINT32 | File id |
+| UINT32 | Filename crc32c checksum |
+| UINT32 | Filename beginning offset in the decompressed filenames table |
 | UINT32 | File beginning offset in the decompressed block of data |
 | UINT32 | File size |
 
@@ -53,11 +53,11 @@ The goal of the following data is to extract a big block of raw data that can be
 | Data type | Purpose |
 | --------- | ------- |
 | UINT32 | uncompressed raw data blocks size, usually 65536 (0xFFFF) |
-| UINT32 | unknown, used to calculate the amount of raw blocks |
+| UINT32 | total uncompressed data size |
 
 The amount of raw data blocks is calulated using the following formula:
 
-    blocks_amount = ((unknown + uncompressed_block_size - 1) // uncompressed_block_size) + 1
+    blocks_amount = ((total_uncompressed_data_size + uncompressed_block_size - 1) // uncompressed_block_size) + 1
 
 #### Raw blocks offsets
 
